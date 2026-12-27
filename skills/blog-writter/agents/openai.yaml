@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draftpunk · Blog Writter"
+  short_description: "Create illustrated developer blogs and ready-to-use ZIPs"
+  default_prompt: "Use $blog-writter to turn my topic into blog.md with a Vercel-inspired cover, real screenshots, verified GitHub links, diagrams and a final ZIP."
