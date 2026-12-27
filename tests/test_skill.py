@@ -7,7 +7,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / "skills/blog-writter"
+SKILL = ROOT / "skills/draftpunk"
 CLI = SKILL / "scripts/blog.py"
 
 

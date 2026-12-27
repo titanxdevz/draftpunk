@@ -1,9 +1,9 @@
 ---
-name: blog-writter
-description: Turn a topic, code or notes into an illustrated developer blog.md and final ZIP with an original Vercel-inspired cover, real screenshots, verified GitHub links and original diagrams. Use for Draftpunk, Blog Writter, $blog requests, technical articles, launches, explainers and tutorials, including Hinglish requests.
+name: draftpunk
+description: Turn a topic, code or notes into an illustrated developer blog.md and final ZIP with an original Vercel-inspired cover, real screenshots, verified GitHub links and original diagrams. Use for Draftpunk and $draftpunk requests, technical articles, launches, explainers and tutorials, including Hinglish requests.
 ---
 
-# Draftpunk · Blog Writter
+# Draftpunk
 
 A topic alone is enough. Follow the requested language, format and audience. Otherwise infer a specific reader and practical question. Use these defaults for every full post, including updates to existing posts. Respect narrower requests such as a text edit or outline. Never publish without authorization.
 
@@ -39,4 +39,4 @@ python "<skill>/scripts/blog.py" pack "<topic>/blog.md" "<output>/<slug>.zip"
 
 Fix errors and review warnings before delivery. The packer checks portable inline Markdown and bundles only referenced image assets plus the post. Use equivalent packaging and checks for other formats or environments without Python. Verify extraction, including relative paths. Always return the final ZIP first, then direct links to `blog.md` and the cover or requested image prompt. Mention any unavailable evidence or untested steps. If the environment cannot create files, clearly state that a ZIP was not produced and provide the full Markdown and available assets.
 
-`<skill>` means this skill folder. Use the skill name `blog-writter` in hosts with skill support. In other chats, follow these instructions when the user asks for a Draftpunk article. Host-specific shortcuts vary.
+`<skill>` means this skill folder. In Codex use `$draftpunk` followed by the topic. In other skill hosts use the skill name `draftpunk`. In other chats, follow these instructions when the user asks for a Draftpunk article. Host-specific shortcuts vary.
