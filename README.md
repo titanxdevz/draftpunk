@@ -27,7 +27,7 @@ If your assistant can't open the link, paste [the instructions](skills/draftpunk
 
 ## Install
 
-With Node.js and Git installed, run this from your project folder.
+Find [Draftpunk on skills.sh](https://skills.sh/titanxdevz/draftpunk/draftpunk) or run this from your project folder with Node.js and Git installed.
 
 ```sh
 npx skills add titanxdevz/draftpunk --skill draftpunk
